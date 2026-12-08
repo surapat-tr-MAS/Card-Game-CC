@@ -1,0 +1,24 @@
+{
+  "name": "cc-card-battle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CC Card Battle: ศึกการ์ดสารวัตรลิขสิทธิ์ — เกมการ์ด 3D Creative Commons แบบ Multiplayer LAN",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "vendor": "node scripts/vendor-three.js",
+    "test": "node test/e2e.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  },
+  "type": "module",
+  "devDependencies": {
+    "socket.io-client": "^4.8.4",
+    "three": "0.160.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
